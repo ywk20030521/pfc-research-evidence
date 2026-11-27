@@ -1,0 +1,47 @@
+name: Feature request
+description: Propose a validation, evidence or feedback capability
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the four-Skill boundary first: execution, analysis and user
+        orchestration belong to other Skills. Formal validation and Evidence
+        belong here.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research or engineering problem
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed capability
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria and falsification conditions
+      description: RE features must be checkable against explicit criteria.
+    validations:
+      required: true
+  - type: dropdown
+    id: contract
+    attributes:
+      label: Schema impact
+      options:
+        - "No"
+        - "Yes - additive only"
+        - "Yes - breaking"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification plan
+      description: List tests and real PFC evidence needed; do not claim validation from design alone.
+    validations:
+      required: true

@@ -1,0 +1,30 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+  categories:
+    - title: Data contract and schema
+      labels:
+        - contract
+        - schema
+        - migration
+    - title: M1-M6 scientific capabilities
+      labels:
+        - m1-hypothesis
+        - m2-verification
+        - m3-calibration
+        - m4-uncertainty
+        - m5-findings
+        - m6-feedback
+    - title: Evidence integrity
+      labels:
+        - evidence
+        - provenance
+        - no-fake-pass
+    - title: Documentation and repository configuration
+      labels:
+        - documentation
+        - repository-config
+    - title: Other changes
+      labels:
+        - "*"

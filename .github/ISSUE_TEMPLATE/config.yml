@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Runtime specification and status
+    url: https://github.com/ywk20030521/pfc-research-evidence
+    about: Read README.md, SKILL.md and references/technical_report_v0.2.md first.
+  - name: Security vulnerability
+    url: https://github.com/ywk20030521/pfc-research-evidence/security/advisories/new
+    about: Report exploitable defects privately.
